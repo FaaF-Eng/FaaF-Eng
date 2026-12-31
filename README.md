@@ -39,16 +39,6 @@ const engineeringFocus = {
 | **Data & platform** | ScyllaDB, SQL, MySQL, SQLite, AWS S3, Lambda, EKS, microservices, environment configuration |
 | **Quality & delivery** | Git, GitHub, signed commits, Pull Requests, Git worktrees, Jest, React Testing Library, ESLint, Prettier, SonarQube, Checkmarx, CI/CD |
 
-## Selected work
-
-| Project | What I built | Highlights |
-| --- | --- | --- |
-| **Enterprise Planning Platform** | Corporate planning front-end for complex commercial workflows. | Multi-country UX, permissions, BFF integration, virtualized tables, block pagination and data-intensive flows. |
-| **Virtual Engineering Product Simulator** | Interactive web simulator for product demonstrations and technical training. | High-performance interface, equipment navigation flows and a practical sales enablement experience. |
-| **[Sauder Equipamentos](https://github.com/FaaF-Eng/Sauder-website)** | Institutional website for an industrial thermal engineering company. | Responsive UI, clear information architecture and an industrial visual system. |
-| **Hollow Protocol** | Browser horror-game prototype built around interaction and atmosphere. | Vanilla HTML/CSS/JavaScript, panoramic navigation, state-driven interface and audio interaction. |
-
-> Some enterprise work is private or protected by confidentiality. The public projects here are the best place to explore my implementation style.
 
 ## How I work
 
